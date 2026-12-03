@@ -6,6 +6,11 @@ name: douyin-discover
 description: 抖音发现数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音发现数据｜内容发现·热点发现·账号发现·按需取回"
+display_name_en: "Douyin Discover"
+description_zh: "抖音发现数据所需的公开数据（只读）：关键词搜索按 --keyword 发现作品（标题、发布时间、互动数与作者信息字段）；用户/达人搜索按 --keyword 发现账号（sec_uid、nickname、avatar、fans 与 author_url）；热榜命令返回实时热点榜单，用于热点发现与选题；另可按需取回博主作品、作品详情与评论，支撑对标账号、竞品分析与需求挖掘。输出结构化 JSON，stdout 纯 JSON、日志走 stderr；不登录、不发布、不点赞、不评论。用户/达人搜索不支持粉丝量与认证类型筛选。按量 Token 单次最多 10000 条，包月视频搜索/用户搜索/作品 ≤30、评论 ≤50，超限返回 PLAN_LIMIT。适用于内容发现、热点追踪、选题与公域获客（search→comment）。"
+description_en: "Read-only Douyin discovery data: keyword video search takes --keyword and discovers posts (titles, publish time, engagement counts and author information fields); user/creator search by --keyword discovers accounts (sec_uid, nickname, avatar, fans and author_url); the trending command returns a real-time hot list for hotspot discovery and topic selection. Creator posts, post detail and comments are also available on demand for benchmark accounts, competitor analysis and demand mining. All output is structured JSON with pure stdout and logs to stderr. No login, posting, liking or commenting. User/creator search does not support filtering by follower count or verification type. Pay-per-use up to 10000 rows per call; monthly plan limits video search, user search and posts to 30 and comments to 50, returning PLAN_LIMIT when exceeded. For content discovery, trend tracking, topic selection and customer acquisition (search to comment)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
